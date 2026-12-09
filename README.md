@@ -1,5 +1,5 @@
 <div align="center">
-  <p><sub>Full-Stack &amp; Systems Engineering</sub></p>
+  <p><sub>FULL-STACK &amp; SYSTEMS ENGINEERING</sub></p>
   <img src="./assets/hero.svg" alt="Vaibhav Saini — Full-Stack &amp; Systems Engineer" width="100%" />
   <h3>Backend-first. Systems-minded.</h3>
   <p>Building multi-tenant products, financial platforms, and AI agent systems that stay correct under concurrency and failure.</p>
@@ -28,7 +28,7 @@ I build full-stack web applications and backend systems with a focus on explicit
 </td>
 <td width="40%" valign="top">
 
-`Quick facts`
+`QUICK FACTS`
 
 - **Location:** Delhi, India
 - **Education:** B.Tech CSE (2024–2028)
@@ -170,5 +170,5 @@ Goal-driven wealth planning, holdings, and order previews.
     <a href="https://x.com/vaibhxdev">X</a> ·
     <a href="https://linkedin.com/in/vaibhavsaini2/">LinkedIn</a>
   </p>
-  <p><sub>Crafted with real project telemetry · Delhi, India</sub></p>
+  <p><sub>Precision Identity System · Delhi, India</sub></p>
 </div>
