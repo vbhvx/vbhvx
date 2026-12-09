@@ -24,11 +24,6 @@
 - Geospatial Data Platforms
 
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=vbhvx&theme=radical&radius=10" alt="vbhvx's Activity Graph" />
-</p>
-
 
 ## 🛠️ Languages & Tools
 
